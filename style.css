@@ -1,0 +1,736 @@
+/* ===========================
+   SAF KƏND PREMIUM CSS
+   =========================== */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#f8f8f3;
+color:#222;
+overflow-x:hidden;
+}
+
+/* LOADER */
+
+#loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:white;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+z-index:999999;
+transition:.6s;
+}
+
+.loader-logo{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:15px;
+}
+
+.loader-logo h2{
+font-size:34px;
+color:#2f7b2d;
+}
+
+.loader-logo::before{
+content:"";
+width:70px;
+height:70px;
+border-radius:50%;
+border:6px solid #ddd;
+border-top:6px solid #2f7b2d;
+animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+
+100%{
+transform:rotate(360deg);
+}
+
+}
+
+/* HEADER */
+
+header{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 9%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,.75);
+backdrop-filter:blur(18px);
+z-index:999;
+transition:.4s;
+
+}
+
+.logo{
+
+font-size:30px;
+font-weight:700;
+color:#2f7b2d;
+
+}
+
+nav{
+
+display:flex;
+gap:35px;
+
+}
+
+nav a{
+
+text-decoration:none;
+color:#222;
+font-weight:600;
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#2f7b2d;
+
+}
+
+.menu{
+
+display:none;
+font-size:28px;
+cursor:pointer;
+
+}
+
+/* HERO */
+
+.hero{
+
+position:relative;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+
+}
+
+.hero-image{
+
+position:absolute;
+width:100%;
+height:100%;
+object-fit:cover;
+
+}
+
+.overlay{
+
+position:absolute;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.45);
+
+}
+
+.hero-content{
+
+position:relative;
+z-index:5;
+text-align:center;
+color:white;
+padding:20px;
+animation:fadeUp 1.3s;
+
+}
+
+.hero-content h1{
+
+font-size:72px;
+margin-bottom:15px;
+
+}
+
+.hero-content p{
+
+font-size:22px;
+margin-bottom:35px;
+
+}
+
+.hero-buttons{
+
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+
+}
+
+.btn{
+
+padding:16px 38px;
+background:#2f7b2d;
+border-radius:40px;
+color:white;
+text-decoration:none;
+font-weight:700;
+transition:.4s;
+
+}
+
+.btn:hover{
+
+background:#245e22;
+transform:translateY(-5px);
+
+}
+
+.btn2{
+
+padding:16px 38px;
+background:white;
+color:#2f7b2d;
+border-radius:40px;
+text-decoration:none;
+font-weight:700;
+transition:.4s;
+
+}
+
+.btn2:hover{
+
+transform:translateY(-5px);
+
+}
+
+/* ABOUT */
+
+.about{
+
+padding:120px 9%;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+
+}
+
+.about img{
+
+width:100%;
+border-radius:25px;
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.about h2{
+
+font-size:46px;
+margin-bottom:25px;
+color:#2f7b2d;
+
+}
+
+.about p{
+
+font-size:18px;
+line-height:34px;
+
+}
+
+/* PRODUCTS */
+
+.products{
+
+padding:100px 9%;
+
+}
+
+.products h2{
+
+text-align:center;
+font-size:48px;
+margin-bottom:60px;
+color:#2f7b2d;
+
+}
+
+.cards{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:35px;
+
+}
+
+.card{
+
+background:white;
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 15px 35px rgba(0,0,0,.08);
+transition:.45s;
+
+}
+
+.card:hover{
+
+transform:translateY(-12px);
+
+box-shadow:0 25px 55px rgba(0,0,0,.15);
+
+}
+
+.card img{
+
+width:100%;
+height:240px;
+object-fit:cover;
+
+}
+
+.card h3{
+
+font-size:28px;
+padding:20px;
+
+}
+
+.card h4{
+
+padding:0 20px;
+color:#2f7b2d;
+font-size:25px;
+
+}
+
+.card a{
+
+display:inline-block;
+margin:25px 20px;
+padding:13px 28px;
+background:#2f7b2d;
+color:white;
+text-decoration:none;
+border-radius:30px;
+transition:.3s;
+
+}
+
+.card a:hover{
+
+background:#225920;
+
+}
+/* ===========================
+   CONTACT
+=========================== */
+
+.contact{
+
+padding:120px 9%;
+background:#f2f8ef;
+
+}
+
+.contact h2{
+
+text-align:center;
+font-size:48px;
+color:#2f7b2d;
+margin-bottom:50px;
+
+}
+
+.contact-box{
+
+max-width:900px;
+margin:auto;
+background:white;
+padding:50px;
+border-radius:25px;
+box-shadow:0 20px 40px rgba(0,0,0,.08);
+text-align:center;
+
+}
+
+.contact-box p{
+
+font-size:20px;
+margin:18px 0;
+
+}
+
+.buttons{
+
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+margin-top:35px;
+
+}
+
+.buttons a{
+
+padding:15px 35px;
+border-radius:40px;
+background:#2f7b2d;
+color:white;
+text-decoration:none;
+font-weight:600;
+transition:.4s;
+
+}
+
+.buttons a:hover{
+
+background:#21591f;
+transform:translateY(-5px);
+
+}
+
+/* ===========================
+FOOTER
+=========================== */
+
+footer{
+
+padding:50px 20px;
+background:#1f4620;
+color:white;
+text-align:center;
+
+}
+
+footer h2{
+
+font-size:35px;
+margin-bottom:10px;
+
+}
+
+footer p{
+
+opacity:.8;
+
+}
+
+/* ===========================
+FLOAT BUTTONS
+=========================== */
+
+.phone-fixed{
+
+position:fixed;
+right:20px;
+bottom:100px;
+width:60px;
+height:60px;
+border-radius:50%;
+background:#2f7b2d;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:25px;
+text-decoration:none;
+box-shadow:0 10px 30px rgba(0,0,0,.25);
+animation:pulse 2s infinite;
+z-index:999;
+
+}
+
+.wp-fixed{
+
+position:fixed;
+right:20px;
+bottom:25px;
+width:60px;
+height:60px;
+border-radius:50%;
+background:#25D366;
+display:flex;
+justify-content:center;
+align-items:center;
+color:white;
+font-size:28px;
+text-decoration:none;
+box-shadow:0 10px 30px rgba(0,0,0,.25);
+animation:pulse 2s infinite;
+z-index:999;
+
+}
+
+@keyframes pulse{
+
+0%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.12);
+
+}
+
+100%{
+
+transform:scale(1);
+
+}
+
+}
+
+/* ===========================
+ANIMATIONS
+=========================== */
+
+@keyframes fadeUp{
+
+0%{
+
+opacity:0;
+transform:translateY(60px);
+
+}
+
+100%{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+.card{
+
+animation:fadeUp .8s ease;
+
+}
+
+.about img{
+
+animation:fadeUp 1s ease;
+
+}
+
+.about-text{
+
+animation:fadeUp 1.2s ease;
+
+}
+
+/* ===========================
+SCROLLBAR
+=========================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#2f7b2d;
+border-radius:50px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#ececec;
+
+}
+
+/* ===========================
+RESPONSIVE
+=========================== */
+
+@media(max-width:991px){
+
+.about{
+
+grid-template-columns:1fr;
+
+}
+
+.hero-content h1{
+
+font-size:50px;
+
+}
+
+.hero-content p{
+
+font-size:18px;
+
+}
+
+.products h2{
+
+font-size:38px;
+
+}
+
+.contact h2{
+
+font-size:38px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+nav{
+
+display:none;
+
+}
+
+.menu{
+
+display:block;
+
+}
+
+.hero{
+
+height:90vh;
+
+}
+
+.hero-content h1{
+
+font-size:42px;
+
+}
+
+.hero-content p{
+
+font-size:17px;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+}
+
+.btn,
+.btn2{
+
+width:220px;
+
+}
+
+.logo{
+
+font-size:25px;
+
+}
+
+.cards{
+
+grid-template-columns:1fr;
+
+}
+
+.contact-box{
+
+padding:30px;
+
+}
+
+.buttons{
+
+flex-direction:column;
+
+}
+
+.buttons a{
+
+width:100%;
+
+}
+
+.phone-fixed,
+.wp-fixed{
+
+width:55px;
+height:55px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.hero-content h1{
+
+font-size:35px;
+
+}
+
+.products h2{
+
+font-size:30px;
+
+}
+
+.about h2{
+
+font-size:30px;
+
+}
+
+.contact h2{
+
+font-size:30px;
+
+}
+
+.about{
+
+padding:70px 20px;
+
+}
+
+.products{
+
+padding:70px 20px;
+
+}
+
+.contact{
+
+padding:70px 20px;
+
+}
+
+}
